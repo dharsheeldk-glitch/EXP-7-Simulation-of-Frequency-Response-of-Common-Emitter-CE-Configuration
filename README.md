@@ -21,7 +21,8 @@ Circuit Diagram
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
 
-<img width="545" height="577" alt="image" src="https://github.com/user-attachments/assets/e69d07cf-bf21-43a8-b367-c934d660f8da" />
+<img width="965" height="1024" alt="image" src="https://github.com/user-attachments/assets/75e8fcba-8d00-48d0-9cfb-94a2ce77e3f8" />
+
 
 
 The frequency-response graph is obtained from the LTspice simulation window by placing the probe at the required output node.
