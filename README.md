@@ -13,6 +13,7 @@ Procedure
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
 Circuit Diagram
 
+<img width="866" height="453" alt="image" src="https://github.com/user-attachments/assets/c1a01f66-1257-47b9-b9b4-38486e3454de" />
 
 
 
@@ -20,6 +21,7 @@ Circuit Diagram
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
 
+<img width="545" height="577" alt="image" src="https://github.com/user-attachments/assets/e69d07cf-bf21-43a8-b367-c934d660f8da" />
 
 
 The frequency-response graph is obtained from the LTspice simulation window by placing the probe at the required output node.
